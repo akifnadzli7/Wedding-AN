@@ -623,73 +623,82 @@
 
     // CAMERA START
 
-    async function startCamera() {
+    
+ // CAMERA START
 
-      showCameraError("");
+async function startCamera() {
 
-      if (!navigator.mediaDevices ||
-          !navigator.mediaDevices.getUserMedia) {
+  console.log("Start Camera button clicked!");
 
-        showCameraError(
-          "Your browser does not support camera access. Please use HTTPS and a modern browser."
-        );
+  showCameraError("");
 
-        return;
-      }
+  if (!navigator.mediaDevices ||
+      !navigator.mediaDevices.getUserMedia) {
 
-      stopCamera();
+    showCameraError(
+      "Camera access is unavailable. Please use HTTPS and a modern browser."
+    );
 
-      try {
+    return;
+  }
 
-        cameraStream =
-          await navigator.mediaDevices.getUserMedia({
+  stopCamera();
 
-            video: {
-              facingMode: {
-                ideal: currentFacingMode
-              },
-              width: {
-                ideal: 1280
-              },
-              height: {
-                ideal: 960
-              }
-            },
+  try {
 
-            audio: false
+    console.log("Requesting camera permission...");
 
-          });
+    cameraStream = await navigator.mediaDevices.getUserMedia({
 
-        video.srcObject = cameraStream;
+      video: {
+        facingMode: {
+          ideal: currentFacingMode
+        },
+        width: {
+          ideal: 1280
+        },
+        height: {
+          ideal: 960
+        }
+      },
 
-// Mirror the front camera only.
-// Keep the rear camera in its normal orientation.
-video.style.transform =
-  currentFacingMode === "user"
-    ? "scaleX(-1)"
-    : "none";
+      audio: false
 
-await video.play();
+    });
 
-        cameraPlaceholder.classList.add("hidden");
+    console.log("Camera stream obtained!");
 
-        captureButton.disabled = false;
-        switchCameraButton.disabled = false;
+    video.srcObject = cameraStream;
 
-        startCameraButton.textContent = "Restart Camera";
+    video.style.transform =
+      currentFacingMode === "user"
+        ? "scaleX(-1)"
+        : "none";
 
-      } catch (error) {
+    await video.play();
 
-        console.error("Camera error:", error);
+    console.log("Video playing!");
 
-        showCameraError(
-          "Unable to access your camera. Please check your browser permissions and make sure no other application is using the camera. Error: " +
-          error.name
-        );
+    cameraPlaceholder.classList.add("hidden");
 
-      }
+    captureButton.disabled = false;
+    switchCameraButton.disabled = false;
 
-    }
+    startCameraButton.textContent = "Restart Camera";
+
+  } catch (error) {
+
+    console.error("Camera error:", error);
+
+    showCameraError(
+      "Unable to access camera. Error: " + error.name +
+      " - " + error.message
+    );
+
+  }
+
+}
+
 
 
     // STOP CAMERA
