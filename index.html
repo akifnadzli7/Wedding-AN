@@ -313,48 +313,31 @@
       to { transform: rotate(360deg); }
     }
 
-    @media (max-width: 380px) {
-      h1 {
-        font-size: 29px;
-      }
-
-      .panel {
-        padding: 18px 13px;
-      }
-
-      /* TOP WEDDING PICTURE */
-
+    /* TOP WEDDING PICTURE /
 .hero-image-wrap {
-  width: 50%;
-  max-width: 340px;
-  margin: 0 auto 22px;
-  overflow: visible;
-  border-radius: 10px;
-  border: 1px solid #e9e2d8;
-  text-align: center;
-  background: #eeeae4;
-  box-shadow: 0 4px 14px rgba(70, 55, 35, 0.08);
+width: 100%;
+margin: 0 auto 20px;
+text-align: center;
+}
+.hero-image-wrap .wedding-top-image {
+display: block;
+width: 160px !important;
+max-width: 160px !important;
+height: auto !important;
+margin: 0 auto;
+border-radius: 10px;
+box-shadow: 0 4px 14px rgba(70, 55, 35, 0.10);
 }
 
-.hero-image-wrap img {
-  display: block;
-  width: 50%;
-  height: auto;
-  object-fit: cover;
-  object-position: center;
+/* PHONE ADJUSTMENTS /
+@media (max-width: 380px) {
+h1 {
+font-size: 29px;
 }
-
-.wedding-top-image{
-  display: block;
-  width:180px;
-  max-width: 55vw;
-  height: auto;
-  margin: 0 auto;
-  object-fit: contain;
-  border-radius: 10px;
-  box-shadow: 0 4px 14px rgba(70,55,35,0.10);
+.panel {
+padding: 18px 13px;
 }
-    }
+}
   </style>
 </head>
 
