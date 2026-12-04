@@ -313,9 +313,65 @@
       to { transform: rotate(360deg); }
     }
 
+  /* WEDDING PHOTO GALLERY LINK */
+.gallery-card {
+  background: #fff;
+  border: 1px solid #e9e2d8;
+  border-radius: 12px;
+  padding: 26px 20px;
+  margin: 28px 0 18px;
+  box-shadow: 0 5px 20px rgba(70, 55, 35, 0.05);
+  text-align: center;
+}
+.gallery-heart {
+  font-size: 28px;
+  color: #a18b70;
+  margin-bottom: 8px;
+}
+.gallery-title {
+  font-size: 22px;
+  font-weight: normal;
+  color: #5d5044;
+  margin: 0 0 8px;
+}
+.gallery-text {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #8c8176;
+  line-height: 1.6;
+  margin: 0 auto 18px;
+  max-width: 360px;
+}
+.gallery-button {
+  display: inline-block;
+  width: 100%;
+  max-width: 280px;
+  padding: 14px 18px;
+  background: #88745d;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+.gallery-button:hover {
+  background: #75624f;
+}
+.gallery-button:active {
+  transform: scale(0.98);
+}
+.gallery-note {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  color: #a09282;
+  margin-top: 13px;
+}
 
 /* PHONE ADJUSTMENTS /
-@media (max-width: 120px) {
+@media (max-width: 360px) {
 h1 {
 font-size: 29px;
 }
@@ -337,7 +393,7 @@ padding: 18px 13px;
     alt="Alif and Nadhirah wedding"
     style="
     display:block;
-    width: 120px;
+    width: auto;
     height: auto;
     margin:0 auto;
     border-radius:10px;"
@@ -512,6 +568,29 @@ padding: 18px 13px;
       </button>
 
     </section>
+
+
+    <!-- WEDDING PHOTO GALLERY -->
+<div class="gallery-card">
+  <div class="gallery-heart">♡</div>
+  <h2 class="gallery-title">
+    Our Wedding Memories
+  </h2>
+  <p class="gallery-text">
+    Relive the beautiful moments captured by our family
+    and friends throughout our special day.
+  </p>
+  <a
+    class="gallery-button"
+    href="https://drive.google.com/drive/folders/1GL4dx7MPWkuR8_Lfr3dLJenLOSTqxJC8"
+    target="_blank"
+    rel="noopener noreferrer">
+    View All Wedding Photos ♡
+  </a>
+  <div class="gallery-note">
+    Opens our shared wedding photo gallery
+  </div>
+</div>
 
 
     <div class="footer">
