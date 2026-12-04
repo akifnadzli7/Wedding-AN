@@ -328,9 +328,10 @@
   width: 50%;
   max-width: 340px;
   margin: 0 auto 22px;
-  overflow: hidden;
+  overflow: visible;
   border-radius: 10px;
   border: 1px solid #e9e2d8;
+  text-align: center;
   background: #eeeae4;
   box-shadow: 0 4px 14px rgba(70, 55, 35, 0.08);
 }
@@ -341,6 +342,17 @@
   height: auto;
   object-fit: cover;
   object-position: center;
+}
+
+.wedding-top-image{
+  display: block;
+  width:180px;
+  max-width: 55vw;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(70,55,35,0.10);
 }
     }
   </style>
@@ -355,6 +367,7 @@
   <img
     src="8e23fb24-96ec-4a5e-935d-f5c9f4ea9b94.jpg"
     alt="Alif and Nadhirah wedding"
+    class="wedding-top-image"
   >
 </div>
 
